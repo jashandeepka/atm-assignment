@@ -12,3 +12,11 @@ print("               Deposit: D")
 print("              Withdraw: W")
 print("                Quit: Q")
 print("****************************************")
+
+selection = input("Enter your selection: ")
+
+if selection.upper() not in ["D", "W", "Q"]:
+    print()
+    print("****************************************")
+    print("           INVALID SELECTION")
+    print("****************************************")
