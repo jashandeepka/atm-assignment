@@ -27,3 +27,13 @@ elif selection.upper() in ["D", "W"]:
     while amount <= 0:
         print("[!] Invalid transaction amount!")
         amount = float(input("Enter the transaction amount: "))
+
+    if selection.upper() == "D":
+        customer_balance = customer_balance + amount
+        print()
+        print("****************************************")
+        print(f"   Your current balance is: ${customer_balance:,.2f}")
+        print("****************************************")
+
+
+        
