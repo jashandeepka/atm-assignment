@@ -1,4 +1,14 @@
 import random
 
 customer_balance = round(random.uniform(-1000.00,10000.00),2)
-print(customer_balance)
+
+print("****************************************")
+print("         PIXELL RIVER FINANCIAL")
+print("             ATM Simulator")
+print()
+print(f"   Your current balance is: ${customer_balance:,.2f}")
+print()
+print("               Deposit: D")
+print("              Withdraw: W")
+print("                Quit: Q")
+print("****************************************")
