@@ -35,5 +35,19 @@ elif selection.upper() in ["D", "W"]:
         print(f"   Your current balance is: ${customer_balance:,.2f}")
         print("****************************************")
 
+    elif selection.upper() == "W":
+        if amount > customer_balance:
+           print()
+           print("****************************************")
+           print("           INSUFFICIENT FUNDS")
+           print("****************************************")
+        else:
+           customer_balance = customer_balance - amount
+           print()
+           print("****************************************")
+           print(f"   Your current balance is: ${customer_balance:,.2f}")
+           print("****************************************")
+        
+
 
         
