@@ -20,3 +20,10 @@ if selection.upper() not in ["D", "W", "Q"]:
     print("****************************************")
     print("           INVALID SELECTION")
     print("****************************************")
+ 
+elif selection.upper() in ["D", "W"]:
+    amount = float(input("Enter the transaction amount: "))
+
+    while amount <= 0:
+        print("[!] Invalid transaction amount!")
+        amount = float(input("Enter the transaction amount: "))
