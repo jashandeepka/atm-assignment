@@ -1,3 +1,17 @@
+"""
+Assignment 3 - ATM Simulator
+
+Course :Software Development Fundamentals
+Name : Jashandeep kaur
+Date: 13 March, 2026
+
+Description:
+This program simulates a simple ATM system.It allows the user to deposit
+money,withdraw money and check their balance. All sections are recorded 
+in a log file . This program also logs events such as invalid menu 
+selections and insufficient funds.
+"""
+
 import random
 import time
 import os
